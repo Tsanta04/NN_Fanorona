@@ -1,0 +1,11 @@
+[package]
+name = "fanorona_nn"
+version = "0.1.0"
+edition = "2024"
+authors = ["Tsanta <atnastsanta@gmail.com>"]
+description = "Un réseau de neurones softmax-only pour le jeu traditionnel Fanorona"
+license = "MIT"
+
+[dependencies]
+rand = "0.8"
+ndarray = "0.15"
